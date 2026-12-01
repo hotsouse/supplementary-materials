@@ -1,0 +1,85 @@
+{
+  "source_workbook_name": "COUNTRY_RESOURCE_ADJUSTED_LCOE.xlsx",
+  "source_workbook_sha256": "e02ccbf8469872cfbb276a3eee70d0f5a2d56aa70ab0552d82150a27628afe12",
+  "expected_lcoe_binary_sha256": "4d6151caacf9941a748a2233271689295003b21b1a4da8e09cb4990d2edcb4e6",
+  "approved_png_sha256": "6587d6cf22b066787511ad93801c3618cb102d54cb952561db18cc4665133f2d",
+  "approved_pdf_sha256": "bedf02b136e92d24a167a0741939d3de120c708d7536e75463e7aae2d0ffc866",
+  "source_code_sha256": {
+    "resources.py": "bc9784b18b848e12bd087bb982310397ef1cf93f435da8c83b1fa0d2899d792f",
+    "rebuild.py": "1ed610d058e4b762b51aa50965fc67d6c7834344d1ba89a1aef9081011da75d4",
+    "figure_central_asia.py": "e15541fb502ab5e5ed5a749f039aafbc0b5e16f64f3e6213fbf8940ff2e2605a",
+    "figure_central_asia_style.py": "3f01a2aa45386d69106c2e218a39b52e70fbbafb1bd54950094094291fe50c09"
+  },
+  "original_inputs_manifest": [
+    {
+      "Workspace file": "COUNTRY_RESOURCE_ADJUSTED_LCOE/inputs/solargis_pvpotential_countryranking_2020_data.xlsx",
+      "Bytes": "129014",
+      "SHA256": "8a73d15c8ad1e8c8f82bb3b879ac8b34143a420b2b45ba37722394104a63696d"
+    },
+    {
+      "Workspace file": "COUNTRY_RESOURCE_ADJUSTED_LCOE/inputs/ne_10m_admin_0_countries.zip",
+      "Bytes": "4930492",
+      "SHA256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+    },
+    {
+      "Workspace file": "COUNTRY_RESOURCE_ADJUSTED_LCOE/inputs/ne_10m_lakes.zip",
+      "Bytes": "2349685",
+      "SHA256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a"
+    },
+    {
+      "Workspace file": "data/KAZ_capacity-factor_IEC2.tif",
+      "Bytes": "184628227",
+      "SHA256": "cc21ada6e62577b7cb6de2357f58ad879359d290a63f25d0fe75b2e5009d7e48"
+    },
+    {
+      "Workspace file": "data/KGZ_capacity-factor_IEC2.tif",
+      "Bytes": "14721664",
+      "SHA256": "e7a35d66c7dd7ba9a2efa71c1cdda05ba25e0edbb099d142bf876860bc21ccfa"
+    },
+    {
+      "Workspace file": "data/TJK_capacity-factor_IEC2.tif",
+      "Bytes": "10284915",
+      "SHA256": "6de89fc30ffb545f763a43e6c57e0cb3835fb02f1eb074bcded4c188f15c3b5a"
+    },
+    {
+      "Workspace file": "data/TKM_capacity-factor_IEC2.tif",
+      "Bytes": "31111862",
+      "SHA256": "1845bc0e2d7968ffca09868b83d167c249c3c0505f8a73ea6cb7b4a64052d87b"
+    },
+    {
+      "Workspace file": "data/UZB_capacity-factor_IEC2.tif",
+      "Bytes": "27946890",
+      "SHA256": "022ee4f9641f98e03ff70641de62f347146da87c6cadff035d030a6a2b16eada"
+    }
+  ],
+  "counts": {
+    "KAZ | Solar PV": 10000,
+    "KGZ | Solar PV": 10000,
+    "TJK | Solar PV": 10000,
+    "TKM | Solar PV": 10000,
+    "UZB | Solar PV": 10000,
+    "KAZ | Onshore Wind": 10000,
+    "KGZ | Onshore Wind": 10000,
+    "TJK | Onshore Wind": 10000,
+    "TKM | Onshore Wind": 10000,
+    "UZB | Onshore Wind": 10000
+  },
+  "approved_pdf_without_creationdate_sha256": "44e1b8b1e3df8b8a12542142e18254aa83cc7250f42532dd4d159ac58a7688cc",
+  "source_renderer_settings": {
+    "font_family": "Times New Roman",
+    "font_size_pt": 30,
+    "font_weight": "bold",
+    "figure_inches": [
+      18,
+      10
+    ],
+    "png_dpi": 600,
+    "colors": [
+      "#ff7900",
+      "#009bdf"
+    ],
+    "title": false,
+    "country_names": false,
+    "irena_reference_lines": false
+  }
+}

@@ -1,0 +1,11 @@
+ISO3,Technology,CAPEX USD 2025/kW,Fixed O&M,Fixed O&M unit,Variable O&M USD 2025/MWh,Life years,Rate,New point CF,New CF treatment,CAPEX global lower calibration,CAPEX global upper calibration,Prior range interpretation
+KAZ,Solar PV,667,11.23,2025_USD_per_kW_year,0,25,0.08,0.15364683219178082,GSA Level 1 PVOUT,383,1211,quantiles
+KGZ,Solar PV,667,11.23,2025_USD_per_kW_year,0,25,0.08,0.17157160102739724,GSA Level 1 PVOUT,383,1211,quantiles
+TJK,Solar PV,667,11.23,2025_USD_per_kW_year,0,25,0.08,0.1809822089041096,GSA Level 1 PVOUT,383,1211,quantiles
+TKM,Solar PV,667,11.23,2025_USD_per_kW_year,0,25,0.08,0.1821163184931507,GSA Level 1 PVOUT,383,1211,quantiles
+UZB,Solar PV,640,11.23,2025_USD_per_kW_year,0,25,0.08,0.1779884931506849,GSA Level 1 PVOUT,383,1211,quantiles
+KAZ,Onshore Wind,1353,38.33014769765421,2025_USD_per_kW_year,0,25,0.08,0.3846074208258572,GWA IEC II gross land mean,632,2208,quantiles
+KGZ,Onshore Wind,976,38.33014769765421,2025_USD_per_kW_year,0,25,0.08,0.1686660361501227,GWA IEC II gross land mean,632,2208,quantiles
+TJK,Onshore Wind,976,38.33014769765421,2025_USD_per_kW_year,0,25,0.08,0.18095347496818048,GWA IEC II gross land mean,632,2208,quantiles
+TKM,Onshore Wind,976,38.33014769765421,2025_USD_per_kW_year,0,25,0.08,0.3484555040841122,GWA IEC II gross land mean,632,2208,quantiles
+UZB,Onshore Wind,1382,38.33014769765421,2025_USD_per_kW_year,0,25,0.08,0.33029869730331435,GWA IEC II gross land mean,632,2208,quantiles

@@ -1,0 +1,21 @@
+{
+  "resource_mode": "primary solar workbook and five raw wind GeoTIFFs",
+  "monte_carlo": "regenerated random.Random Gaussian stream, verified against archived CAPEX",
+  "python": "3.13.1",
+  "versions": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.10.9",
+    "openpyxl": "3.1.5",
+    "rasterio": "1.5.2",
+    "pyshp": "3.1.10",
+    "pillow": "12.2.0"
+  },
+  "output_sha256": {
+    "results/country_summary.csv": "7b7f3cc212bb57f3d652d5880c55e2a4ba55911410dd7c74fc1076b8f63fd854",
+    "results/mc_draws.csv": "5297aed9b64b7a2a67c1ff311161c342a4e18c2f1245d027d7aa845e1112d8da",
+    "results/regional_summary.csv": "c204ceef3ca00d0a778e28292c887da9383c117c13010aea84e6416d5567ff31",
+    "results/resource_audit.csv": "dc905c2c901f0bf2f7296a9f4ed16fa855cffa9ecba597232cc54c88292b4676",
+    "figures/Figure_3.pdf": "d68a5a30b7b28eba86c81b7f89ed8a34dfc8e6105022b71d935e2ee84ca3aec8",
+    "figures/Figure_3.png": "6587d6cf22b066787511ad93801c3618cb102d54cb952561db18cc4665133f2d"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "source_preservation": {
+    "files_checked": 51,
+    "changed": []
+  },
+  "independent_full_runs": 2,
+  "additional_default_full_run": true,
+  "clean_environment": "CPython 3.13.1; second environment installed solely from requirements.txt",
+  "tests": {
+    "run": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "country_statistic_checks": 70,
+  "regional_statistic_checks": 12,
+  "max_abs_summary_difference_usd_mwh": 1.3358203432289883e-12,
+  "numerical_tolerance": {
+    "rtol": 2e-12,
+    "atol": 2e-10
+  },
+  "capex_validation": {
+    "draws_checked": 100000,
+    "max_relative_difference": 2e-15,
+    "max_absolute_difference_usd_kw": 1.1823431123048067e-11
+  },
+  "raw_resource_validation": {
+    "solar_primary_workbook": true,
+    "wind_original_tiffs_hash_verified": 5,
+    "wind_independent_geometry_and_area_check": true
+  },
+  "approved_figure": {
+    "png_byte_identical": true,
+    "png_sha256": "6587d6cf22b066787511ad93801c3618cb102d54cb952561db18cc4665133f2d",
+    "pdf_content_identical_after_removing_creationdate_only": true,
+    "pdf_normalized_sha256": "44e1b8b1e3df8b8a12542142e18254aa83cc7250f42532dd4d159ac58a7688cc"
+  },
+  "independent_run_csv_sha256": {
+    "country_summary.csv": "7b7f3cc212bb57f3d652d5880c55e2a4ba55911410dd7c74fc1076b8f63fd854",
+    "regional_summary.csv": "c204ceef3ca00d0a778e28292c887da9383c117c13010aea84e6416d5567ff31",
+    "mc_draws.csv": "5297aed9b64b7a2a67c1ff311161c342a4e18c2f1245d027d7aa845e1112d8da",
+    "resource_audit.csv": "dc905c2c901f0bf2f7296a9f4ed16fa855cffa9ecba597232cc54c88292b4676"
+  },
+  "limitations": [
+    "Exact GWA release and stable public archive of pinned raster vintage not established.",
+    "Original IRENA 2025 cost PDF and MUV source workbook absent; inherited values and attribution preserved, not newly verified against those documents.",
+    "Missing legacy generator replaced with numerically validated recovered Gaussian stream.",
+    "Proprietary Times New Roman Bold file must be supplied by the reproducing environment."
+  ],
+  "git_checkout_validation": {
+    "git_checkout_input_hashes": true,
+    "default_missing_rasters_fail": true,
+    "processed_checkout_reproduction": true,
+    "checkout_tests": {
+      "total": 11,
+      "passed": 10,
+      "skipped_raw_wind": 1
+    },
+    "publication_files": 42,
+    "publication_bytes": 13136248,
+    "credential_or_machine_path_findings": []
+  }
+}

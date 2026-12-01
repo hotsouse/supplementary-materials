@@ -1,0 +1,6 @@
+Setting,Value
+days for annual GSA yield,365.25
+hours per modeled year,8760
+real discount rate,0.08
+simulations per key,10000
+seed,20261024

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.validation/
+*_local.py
+data/raw/*.tif
+results/mc_draws.csv
+*.tmp
+.DS_Store
+Thumbs.db

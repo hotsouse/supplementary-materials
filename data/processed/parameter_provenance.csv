@@ -1,0 +1,91 @@
+ISO3,technology,parameter,value,file,page,table_figure_section,data_year,source_evidence,classification
+KAZ,Solar PV,CAPEX_2025_USD_per_kW,667,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+KAZ,Solar PV,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+KAZ,Solar PV,fixed_OM,11.23,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+KAZ,Solar PV,fixed_OM_unit,2025_USD_per_kW_year,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+KAZ,Solar PV,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+KAZ,Solar PV,CAPEX_global_low,383,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+KAZ,Solar PV,CAPEX_global_high,1211,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+KAZ,Solar PV,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+KAZ,Solar PV,scope,"Глобальные CAPEX и КИУМ, O&M для стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+KGZ,Solar PV,CAPEX_2025_USD_per_kW,667,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+KGZ,Solar PV,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+KGZ,Solar PV,fixed_OM,11.23,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+KGZ,Solar PV,fixed_OM_unit,2025_USD_per_kW_year,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+KGZ,Solar PV,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+KGZ,Solar PV,CAPEX_global_low,383,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+KGZ,Solar PV,CAPEX_global_high,1211,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+KGZ,Solar PV,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+KGZ,Solar PV,scope,"Глобальные CAPEX и КИУМ, O&M для стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+TJK,Solar PV,CAPEX_2025_USD_per_kW,667,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+TJK,Solar PV,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+TJK,Solar PV,fixed_OM,11.23,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+TJK,Solar PV,fixed_OM_unit,2025_USD_per_kW_year,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+TJK,Solar PV,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+TJK,Solar PV,CAPEX_global_low,383,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+TJK,Solar PV,CAPEX_global_high,1211,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+TJK,Solar PV,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+TJK,Solar PV,scope,"Глобальные CAPEX и КИУМ, O&M для стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+TKM,Solar PV,CAPEX_2025_USD_per_kW,667,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+TKM,Solar PV,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+TKM,Solar PV,fixed_OM,11.23,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+TKM,Solar PV,fixed_OM_unit,2025_USD_per_kW_year,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+TKM,Solar PV,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+TKM,Solar PV,CAPEX_global_low,383,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+TKM,Solar PV,CAPEX_global_high,1211,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+TKM,Solar PV,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+TKM,Solar PV,scope,"Глобальные CAPEX и КИУМ, O&M для стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+UZB,Solar PV,CAPEX_2025_USD_per_kW,640,IRENA_TEC_2025_2026.pdf,63,"§3.3, рис. 3.2, Uzbekistan",2025,640 USD/кВт DC,Опубликовано
+UZB,Solar PV,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+UZB,Solar PV,fixed_OM,11.23,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+UZB,Solar PV,fixed_OM_unit,2025_USD_per_kW_year,IRENA_TEC_2025_2026.pdf,69,"§3.5, первый абзац",2025,"11,23 USD/кВт/год для non-OECD, эксплуатация и обслуживание в совокупности",Опубликовано
+UZB,Solar PV,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+UZB,Solar PV,CAPEX_global_low,383,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+UZB,Solar PV,CAPEX_global_high,1211,IRENA_TEC_2025_2026.pdf,61,"§3.3, рис. 3.1",2025,667; P05 383; P95 1211 USD/кВт DC,Опубликовано
+UZB,Solar PV,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+UZB,Solar PV,scope,"Страновой CAPEX, остальные параметры — ориентиры",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+KAZ,Onshore Wind,CAPEX_2025_USD_per_kW,1353,IRENA_TEC_2025_2026.pdf,47,"§2.3, рис. 2.4, Kazakhstan",2025,1353 USD/кВт,Опубликовано
+KAZ,Onshore Wind,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+KAZ,Onshore Wind,fixed_OM,38.33014769765421,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+KAZ,Onshore Wind,fixed_OM_unit,2025_USD_per_kW_year,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+KAZ,Onshore Wind,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+KAZ,Onshore Wind,CAPEX_global_low,632,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+KAZ,Onshore Wind,CAPEX_global_high,2208,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+KAZ,Onshore Wind,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+KAZ,Onshore Wind,scope,"Страновые CAPEX и КИУМ, остальные параметры — ориентиры",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+KGZ,Onshore Wind,CAPEX_2025_USD_per_kW,976,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+KGZ,Onshore Wind,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+KGZ,Onshore Wind,fixed_OM,38.33014769765421,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+KGZ,Onshore Wind,fixed_OM_unit,2025_USD_per_kW_year,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+KGZ,Onshore Wind,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+KGZ,Onshore Wind,CAPEX_global_low,632,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+KGZ,Onshore Wind,CAPEX_global_high,2208,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+KGZ,Onshore Wind,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+KGZ,Onshore Wind,scope,"Глобальные CAPEX и КИУМ, O&M для прочих стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+TJK,Onshore Wind,CAPEX_2025_USD_per_kW,976,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+TJK,Onshore Wind,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+TJK,Onshore Wind,fixed_OM,38.33014769765421,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+TJK,Onshore Wind,fixed_OM_unit,2025_USD_per_kW_year,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+TJK,Onshore Wind,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+TJK,Onshore Wind,CAPEX_global_low,632,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+TJK,Onshore Wind,CAPEX_global_high,2208,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+TJK,Onshore Wind,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+TJK,Onshore Wind,scope,"Глобальные CAPEX и КИУМ, O&M для прочих стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+TKM,Onshore Wind,CAPEX_2025_USD_per_kW,976,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+TKM,Onshore Wind,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+TKM,Onshore Wind,fixed_OM,38.33014769765421,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+TKM,Onshore Wind,fixed_OM_unit,2025_USD_per_kW_year,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+TKM,Onshore Wind,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+TKM,Onshore Wind,CAPEX_global_low,632,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+TKM,Onshore Wind,CAPEX_global_high,2208,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+TKM,Onshore Wind,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+TKM,Onshore Wind,scope,"Глобальные CAPEX и КИУМ, O&M для прочих стран вне ОЭСР",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
+UZB,Onshore Wind,CAPEX_2025_USD_per_kW,1382,IRENA_TEC_2025_2026.pdf,47,"§2.3, рис. 2.4, Uzbekistan",2025,1382 USD/кВт,Опубликовано
+UZB,Onshore Wind,life_years,25,lcoe_data.pdf,202,"Приложение I, табл. A1",Методика для среза 2024,25 лет,Опубликовано
+UZB,Onshore Wind,fixed_OM,38.33014769765421,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+UZB,Onshore Wind,fixed_OM_unit,2025_USD_per_kW_year,lcoe_data.pdf; CMO-Historical-Data-Annual.xlsx,209; лист Excel,"Табл. A3, Other non-OECD; Annual Indices (Real), R74:R75",O&M 2024; MUV 2024 и 2025,"38 USD 2024/кВт/год × 116,1 / 115,1",Производный пересчёт
+UZB,Onshore Wind,variable_OM_2025_USD_per_MWh,0,model.py,,lcoe(),Не применимо,Отдельная переменная строка равна нулю. Годовой O&M учтён отдельно.,Допущение модели
+UZB,Onshore Wind,CAPEX_global_low,632,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+UZB,Onshore Wind,CAPEX_global_high,2208,IRENA_TEC_2025_2026.pdf,45,"§2.3, рис. 2.3",2025,976; P05 632; P95 2208 USD/кВт,Опубликовано
+UZB,Onshore Wind,range_type,quantiles,model.py,,TECH и simulate(),Не применимо,Логнормальное и логит-нормальное по P05/P95 либо равномерное по опубликованным границам,Допущение модели
+UZB,Onshore Wind,scope,"Страновые CAPEX и КИУМ, остальные параметры — ориентиры",model.py,,LOCAL и scope(),Не применимо,"Категория применимости определяется источниками CAPEX, КИУМ и O&M выше",Допущение модели
